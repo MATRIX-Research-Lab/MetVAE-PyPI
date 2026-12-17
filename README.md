@@ -637,20 +637,22 @@ Report bugs and ask questions on the [GitHub issue page](https://github.com/MATR
 
 ## Citation
 
-If you use MetVAE, please cite the protocol preprint. The manuscript is under review at STAR Protocols.
+If you use MetVAE, please cite the protocol published in *STAR Protocols*.
 
 ```bibtex
 @article{lin2026metvae,
   title   = {Protocol for constructing correlation-based molecular networks from large-scale untargeted metabolomics data},
   author  = {Lin, Huang and Zhang, Lijun and Lotfi, Ali and Jarmusch, Alan and Lee, Iris and Kim, Adam and Morton, James T. and Aksenov, Alexander},
-  journal = {bioRxiv},
+  journal = {STAR Protocols},
   year    = {2026},
-  doi     = {10.1101/2025.04.26.649581},
-  note    = {PMCID: PMC13131467. Under review at STAR Protocols.}
+  volume  = {7},
+  number  = {4},
+  pages   = {104956},
+  doi     = {10.1016/j.xpro.2026.104956}
 }
 ```
 
-The preprint is available at https://pmc.ncbi.nlm.nih.gov/articles/PMC13131467/.
+The article is available at https://doi.org/10.1016/j.xpro.2026.104956.
 
 ## Acknowledgment
 
